@@ -1,0 +1,12 @@
+{
+  "tokens": [
+    {
+      "chainId": 3448148188,
+      "address": "417769fb45737f5d4f09d1f8040629bf5ad1a747d9",
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/spagencies786-wq/tron-token-logo/main/usdt.png"
+    }
+  ]
+}
